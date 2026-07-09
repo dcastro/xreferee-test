@@ -10,6 +10,6 @@ After running `setup-repo.sh`, this repo will contain:
 
 
 Additionally, `tracked-not-ignored.md`:
-* Contains a reference `@(ref:broken-index-and-working-tree)` that was committed and still exists on disk
-* Contains a reference `@(ref:broken-index-only)` that was committed but no longer exists on disk
-* Contains a reference `@(ref:broken-working-tree-only)` that exists on disk but was not staged
+* Contains a reference `ref:broken-index-and-working-tree` that was committed and still exists on disk
+* Contains a reference `ref:broken-index-only` that was committed but no longer exists on disk
+* Contains a reference `ref:broken-working-tree-only` that exists on disk but was not staged
